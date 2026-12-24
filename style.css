@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+@font-face {
+    font-family: "Lexend Deca";
+    src: url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    min-height: 100dvh;
+    max-width: 100%;
+    max-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    width: 100vw;
+    height: 100dvh;
+    font-family: "Lexend Deca", sans-serif;
+    font-size: medium;
+}
+
+body, p {
+    font-family: "Lexend Deca", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(41, 41, 52);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+body {
+    background-image: url(images/background.png);
+    background-size: cover;
+    height: auto;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#me {
+    margin-top: auto;
+    height: 300px;
+    width: 300px;
+    background-image: url(images/me.png);
+    background-size: contain;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    position: fixed;
+    top: 350px;
+    z-index: 10;
+    align-items:flex-start;
+    animation: float 6s ease-in-out infinite;
+}
+
+.container {
+    margin: 2em;
+    position: fixed;
+}
+
+.content {
+    margin-left: auto;
+    font-family: "Lexend Deca";
+    height: calc(100vh /1.2);
+    width: calc(100vw /1.7);
+    overflow-y: auto;
+    margin-right: 70px;
+    align-items: center;
+    text-align: center;
+    line-height: 50px;
+    padding: 20px;
+
+    background-color: #fffbe3;
+    opacity: 1;
+    background-image:  radial-gradient(circle, #ffc5a3 1.04px, transparent 1.04px), radial-gradient(circle, #ffb6b2 1.04px, transparent 1.04px) ;
+    background-size: 6.5px 26px, 26px 6.5px;
+    background-position: -3.25px -13px, -13px -3.25px;
+
+    border: #e2b699;
+    border-width: 7px;
+    border-style: solid;
+    border-radius: 5px;
+
+    scrollbar-width: thin;
+    z-index: 2;
+    
+    margin-top: 60px;
+    transition: transform 0.2s ease-out;
+
+    scrollbar-color: #3E70BD #62D6FE;
+
+}
+
+.slideOut {
+    transform: translateX(100vw);
+}
+
+.slideIn {
+    transform: translateX(0vw);
+}
+
+#music {
+    width: 300px;
+    height: 40px;
+    margin-right: auto;
+    margin-left: 30px;
+    position: fixed;
+    margin-top: 100px;
+    background-color: #afe6ff;
+    font-family: "Lexend Deca";
+    font-size: large;
+    cursor: pointer;
+    border-radius: 3px;
+    border-color: #3E70BD;
+    border-style: dashed;
+    border-width: 3px;
+}
+
+#music {
+    transition-duration: 0.2s;
+}
+#music:hover {
+    transform: scale(1.05);
+}
+#music:active {
+    background-color: #62D6FE;
+}
+
+#art {
+    width: 300px;
+    height: 40px;
+    margin-right: auto;
+    margin-left: 30px;
+    position: fixed;
+    margin-top: 170px;
+    background-color: #fffbc5;
+    font-family: "Lexend Deca";
+    font-size: large;
+    cursor: pointer;
+    border-radius: 3px;
+    border-color: #ffa45e;
+    border-style: dashed;
+    border-width: 3px;
+}
+
+#art {
+    transition-duration: 0.2s;
+}
+#art:hover {
+    transform: scale(1.05);
+}
+#art:active {
+    background-color: #62D6FE;
+}
+
+#programming {
+    width: 300px;
+    height: 40px;
+    margin-right: auto;
+    margin-left: 30px;
+    position: fixed;
+    margin-top: 240px;
+    background-color: #aaffc7;
+    font-family: "Lexend Deca";
+    font-size: large;
+    cursor: pointer;
+    border-radius: 3px;
+    border-color: #2ac599;
+    border-style: dashed;
+    border-width: 3px;
+}
+
+#programming {
+    transition-duration: 0.2s;
+}
+#programming:hover {
+    transform: scale(1.05);
+}
+#programming:active {
+    background-color: #62D6FE;
+}
+
+#social {
+    width: 300px;
+    height: 40px;
+    margin-right: auto;
+    margin-left: 30px;
+    position: fixed;
+    margin-top: 310px;
+    background-color: #e8b7f4;
+    font-family: "Lexend Deca";
+    font-size: large;
+    cursor: pointer;
+    border-radius: 3px;
+    border-color: #bc5cd4;
+    border-style: dashed;
+    border-width: 3px;
+}
+
+#social {
+    transition-duration: 0.2s;
+}
+#social:hover {
+    transform: scale(1.05);
+}
+#social:active {
+    background-color: #62D6FE;
+}
+
+@keyframes float {
+	0% {
+		transform: translatey(0px);
+	}
+	50% {
+		transform: translatey(-20px);
+	}
+	100% {
+		transform: translatey(0px);
+	}
+}
+
+@keyframes lowkeyfloat {
+	0% {
+		transform: translatey(0px);
+	}
+	50% {
+		transform: translatey(-10px);
+	}
+	100% {
+		transform: translatey(0px);
+	}
+}
+
+@keyframes hover {
+    0% {
+		transform: scale(0);
+	}
+	100% {
+		transform: scale(2);
+    }
+}
+
+@keyframes movement {
+  0% {
+    background-position: 0px bottom;
+  }
+  100% {
+    background-position: 560px bottom;
+  }
+}
+
+#cloud {
+    position: fixed;
+    width: 100%;
+    height: 200px;
+    z-index: -2;
+    background-image: url(images/cloud.png);
+    background-repeat: repeat-x;
+    background-size: 560px auto;
+    background-position: 0px bottom;
+    margin-top: 500px;
+  
+    animation: movement 15s linear infinite;
+    opacity: 0.6;
+}
+
+a {
+    color: #bf7c4f;
+    text-decoration: none;
+}
+ a:hover {
+    text-decoration: underline;
+ }
+
+ a:active {
+    color: #ffa45e;
+ }

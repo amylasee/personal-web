@@ -267,7 +267,7 @@ body {
     background-repeat: repeat-x;
     background-size: 560px auto;
     background-position: 0px bottom;
-    margin-top: 500px;
+    margin-top: 560px;
   
     animation: movement 15s linear infinite;
     opacity: 0.6;

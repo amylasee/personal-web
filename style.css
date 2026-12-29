@@ -3,18 +3,22 @@
     font-family: "Lexend Deca";
     src: url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
 }
+html {
+    scrollbar-width: none;
+}
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 body {
+    margin-top: 20px;
     min-height: 100dvh;
     max-width: 100%;
     max-height: 100vh;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    overflow: scroll;
     width: 100vw;
     height: 100dvh;
     font-family: "Lexend Deca", sans-serif;
@@ -42,32 +46,37 @@ body {
 }
 
 #me {
-    margin-top: auto;
     height: 300px;
     width: 300px;
     background-image: url(images/me.png);
     background-size: contain;
-    margin-bottom: 20px;
-    margin-left: 20px;
-    position: fixed;
+    position: static;
     top: 350px;
     z-index: 10;
-    align-items:flex-start;
     animation: float 6s ease-in-out infinite;
+    background-repeat: no-repeat;
+    display: none;
+}
+
+.buttonlist{
+    width: 300px;
+    justify-content: center;
+    margin: auto;
+
 }
 
 .container {
-    margin: 2em;
-    position: fixed;
+    margin: auto;
+    position: static;
 }
 
 .content {
-    margin-left: auto;
+
     font-family: "Lexend Deca";
-    height: calc(100vh /1.2);
-    width: calc(100vw /1.7);
+    height: 5000px;
+    width: calc(100vw-200px);
     overflow-y: auto;
-    margin-right: 70px;
+
     align-items: center;
     text-align: center;
     line-height: 50px;
@@ -86,8 +95,7 @@ body {
 
     scrollbar-width: thin;
     z-index: 2;
-    
-    margin-top: 60px;
+
     transition: transform 0.2s ease-out;
 
     scrollbar-color: #3E70BD #62D6FE;
@@ -106,9 +114,7 @@ body {
     width: 300px;
     height: 40px;
     margin-right: auto;
-    margin-left: 30px;
-    position: fixed;
-    margin-top: 100px;
+    position: static;
     background-color: #afe6ff;
     font-family: "Lexend Deca";
     font-size: large;
@@ -117,6 +123,8 @@ body {
     border-color: #3E70BD;
     border-style: dashed;
     border-width: 3px;
+    margin-top: 10px;
+    margin-bottom: 20px;
 }
 
 #music {
@@ -133,9 +141,7 @@ body {
     width: 300px;
     height: 40px;
     margin-right: auto;
-    margin-left: 30px;
-    position: fixed;
-    margin-top: 170px;
+    position: static;
     background-color: #fffbc5;
     font-family: "Lexend Deca";
     font-size: large;
@@ -144,6 +150,7 @@ body {
     border-color: #ffa45e;
     border-style: dashed;
     border-width: 3px;
+    margin-bottom: 20px;
 }
 
 #art {
@@ -160,9 +167,7 @@ body {
     width: 300px;
     height: 40px;
     margin-right: auto;
-    margin-left: 30px;
-    position: fixed;
-    margin-top: 240px;
+    position: static;
     background-color: #aaffc7;
     font-family: "Lexend Deca";
     font-size: large;
@@ -171,6 +176,7 @@ body {
     border-color: #2ac599;
     border-style: dashed;
     border-width: 3px;
+    margin-bottom: 20px;
 }
 
 #programming {
@@ -187,9 +193,7 @@ body {
     width: 300px;
     height: 40px;
     margin-right: auto;
-    margin-left: 30px;
-    position: fixed;
-    margin-top: 310px;
+    position: static;
     background-color: #e8b7f4;
     font-family: "Lexend Deca";
     font-size: large;
@@ -198,6 +202,7 @@ body {
     border-color: #bc5cd4;
     border-style: dashed;
     border-width: 3px;
+    margin-bottom: 20px;
 }
 
 #social {
@@ -277,4 +282,50 @@ a {
 
  a:active {
     color: #ffa45e;
+ }
+
+ @media (min-width: 769px) {
+    #music {
+        position: fixed;
+        margin-top: 100px;
+    }
+    #art {
+        position: fixed;
+        margin-top: 170px;
+    }
+    #programming {
+        position: fixed;
+        margin-top: 240px;
+    }
+    #social {
+        position: fixed;
+        margin-top: 310px;
+    }
+    #me {
+        position: fixed;
+        margin-bottom: 20px;
+        margin-left: 20px;
+        margin-top: auto;
+        align-items:flex-start;
+        display: block;
+    }
+    .container {
+        position: fixed;
+        margin: 2em;
+    }
+    .content {
+        height: calc(100vh /1.2);
+        width: calc(100vw /1.7);
+        margin-right: 70px;
+        margin-left: auto;
+        margin-top: 60px;
+    }
+    body {
+     overflow: hidden;
+     margin-top: unset;
+    }
+    .buttonlist {
+        margin: unset;
+        margin-left: 30px;
+    }
  }
